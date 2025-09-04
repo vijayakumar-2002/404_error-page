@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Space Mono', monospace;
+  color: #333;
+  margin: 0;
+}
+
+.logo {
+  font-family: 'Inconsolata', monospace;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 20px;
+}
+
+.container .left {
+  width: 50%;
+  float: left;
+  text-align: center;
+}
+
+.container .left img {
+  width: 70%;
+  height: auto;
+}
+
+.container .right {
+  width: 50%;
+  float: left;
+  padding: 40px;
+}
+
+.container .right h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.container .right p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.btn:hover {
+  background-color: #555;
+}
+
+.footer {
+  clear: both;
+  text-align: center;
+  font-size: 12px;
+  color: #999;
+  margin-top: 80px;
+  padding-bottom: 20px;
+}
+
+.footer span {
+  font-weight: bold;
+}
+ 
